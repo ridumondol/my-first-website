@@ -12,7 +12,7 @@ The project includes multiple HTML pages created to practice different concepts 
 
 ## 📸 Project Preview
 
-![My First Website](./image/your-screenshot.png)
+![My First Website](./my-first-website.png)
 
 > Replace `./image/your-screenshot.png` with the actual path of your screenshot.
 
